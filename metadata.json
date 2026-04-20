@@ -1,0 +1,6 @@
+{
+  "name": "SwiftTrack",
+  "description": "A local-first issue tracker with a drag-and-drop Kanban board, synced to Neon Postgres.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
